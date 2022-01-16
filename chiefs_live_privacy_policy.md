@@ -1,25 +1,97 @@
-CHIEFS LIVE Privacy Policy
+Privacy Policy
+Application privacy statement
+This privacy statement (“Privacy Statement”) applies to the treatment of personally identifiable information submitted by, or otherwise obtained from, you in connection with the associated application (“Application”). The Application is provided by APPS BY KOKETSO (and may be provided by APPS BY KOKETSO on behalf of a APPS BY KOKETSO licensor or partner (“Application Partner”). By using or otherwise accessing the Application, you acknowledge that you accept the practices and policies outlined in this Privacy Statement.
 
-INTRODUCTION This is the Privacy Policy (“Policy”) for the CHIEFS LIVE Application ( “Software”) published by APPS BY KOKETSO (Pty) Ltd (Registration Number 2021/484779/07) (“CHIEFS LIVE”) a private company duly registered in terms of the laws of the Republic of South Africa with registered address at Stand no 2175, Steenbok, 1347
+What personal information does APPS BY KOKETSO collect?
+We collect the following types of information from our users:
 
-ACCEPTANCE 2.1. By using the Software, you acknowledge and agree that you have read, accept, and consent to the terms of our Policy. 2.2. This Policy governs the Software and discloses to you important information about the use and disclosure of your personal information collected through the Software process. We provide this Policy to help you make an informed decision about whether, and how, to use the Software.
+Personal Information You Provide to Us:
+We may receive and store any information you submit to the Application (or otherwise authorize us to obtain – such as, from (for example) your Facebook account). The types of personal information collected may include:
 
-APPLICABLE LAW CHIEFS LIVE will only use your personal information in accordance with the laws of the Republic of South Africa, primarily in accordance with the Protection of Personal Information Act 4 of 2013 (“POPI Act”).
+your full name
+email address
+link on your pic from Facebook/Google (if you logged in)
+Facebook ID or Google (if you logged in)
+IP address
+browser information
+username
+comments and content you made
+data about the manufacturer, model, operating system version of your mobile device, screen resolution
+advertising identifies
+language you chose in your app
+events and visits
+How does APPS BY KOKETSO use the information it collects?
+APPS BY KOKETSO uses the information described in this Privacy Statement internally, to analyze, develop and improve its products and services, and (ii) as set forth below in the “Will APPS BY KOKETSO Share any of the personal information it Collects” section below.
 
-PERSONAL INFORMATION The general purpose of collecting, processing and storing your personal information is to enable CHIEFS LIVE to provide an information and activity management service that allows you to manage, consolidate, visualise and analyse your Savings group activities, financials and other related Savings group matters (“Service”).
+Application partner treatment of personal information
+APPS BY KOKETSO may provide personal information to the applicable Application Partner. The Application Partner’s use of your personal information is subject to the Application Partner’s separate privacy policy – and not this Privacy Statement.
 
-TYPES OF PERSONAL INFORMATION COLLECTED 5.1. Registration information: If you elect to register with the Software, you provide certain personally identifiable and non-identifiable information, such as your email address, when subscribing to the Service. CHIEFS LIVE will need information pertaining to your credit card or other accounts for debit purposes. This information is only disclosed to our authorised billing service providers for collection purposes. 5.2. Profile information: When using the Service you may provide certain other personal information and content such as your name, gender, birth date, mobile phone number, password (should you choose to create one) that you provide when you register to use the Software. If you provide any such information, CHIEFS LIVE will not share it with third parties or use it for any purpose other than to provide the Service. 5.3. Location information: To provide the Service, we derive location information from your wireless carrier, third-party service providers, and/or directly from your mobile device. 5.4. Check information: When you open the Software, your location data is updated on our servers. We retain this information and may use it with other data as part of analysing, improving and supplying the Service. 5.5. Direct communication information: When you send email or other communications to the Software, we retain those communications to process your inquiries, respond to your requests and improve the Service.
+We contractually require all Application Partners to treat your personal information as confidential information and to only use it for the services we need. However, we do not have direct control over how Application Partners use your personal information and we cannot guarantee that our Application Partners will use your personal information as required in our contract with them. For this reason, we are not responsible for our Application Partners misuse of your personal information.
 
-THE USE OF PERSONAL INFORMATION 6.1. CHIEFS LIVE may use your personal information to operate, maintain, and provide to you and other users all the features and functionality of the Service. 6.2. CHIEFS LIVE may use your personal information and location to track and analyse Savings group industry behaviour patterns and trends to improve the quality of the Service and to create new services. 6.3. CHIEFS LIVE may use information such as your IP address to understand the geographic makeup of its customer base and optimise the usability of the Software on your device. 6.4. CHIEFS LIVE may use your email address or mobile number from time to time to send you messages from the Software such as privacy or security related notices, notifying you of major Software or Service updates.
+How is my personal information used for analytics?
+As an online business, it is important for us to know how users interact with our website and apps. We and our Application Partners will collect your Location Information, Device Information, and Advertising IDs so that we can deliver our services to our users, measure, analyze, and improve performance of our products, and to continually update and develop it. Here you can find the full list of analytics partners:
 
-DISCLOSURE OF PERSONAL INFORMATION 7.1. CHIEFS LIVE disclose your personal information only to our authorised service providers with whom we contract to assist us in providing the Software to you. 7.2. Your personal information will not be sold, exchanged, transferred, or given to any third party for any reason whatsoever without your consent. 7.3. CHIEFS LIVE may provide aggregate statistics about our sales, customers, traffic patterns and other Software related information to third parties, but these statistics will not include any information that could identify you. 7.4. CHIEFS LIVE may release personal information, including registration, profile, or location information if required to do so by law, or in the good faith belief that such action is necessary to comply with any South African law. 7.5. CHIEFS LIVE also reserves the right to disclose personal information, including: registration, profile, or location information that CHIEFS LIVE believes, in good faith, is appropriate or necessary to enforce its Terms and Conditions; take precautions against liability; protect CHIEFS LIVE users from fraudulent, abusive, or unlawful uses; investigate and defend CHIEFS LIVE against any third-party claims or allegations; assist government enforcement agencies; protect the security or integrity of the Software or Service; or protect the rights, property, or personal safety of CHIEFS LIVE users.
+For web:
+Google Analytics, privacy policy: https://policies.google.com/privacy?hl=en
+Yandex.Metrika, privacy policy: https://yandex.com/legal/privacy/
+For mobile apps:
+AppMetrika, privacy policy: https://yandex.com/legal/privacy/
+Google Analytics, privacy policy: https://policies.google.com/privacy?hl=en
+Firebase, privacy policy: https://firebase.google.com/support/privacy
+Facebook Analytics, privacy policy: https://www.facebook.com/policy.php
+How is my personal information used for advertising?
+To help us keep our site and apps running, we show ads with the help of third-party advertising partners (“Ad Partners”). We integrate their technologies into our products which are then used by the Ad Partners to determine what kind of ads to display to you.
 
-PROTECTION OF PERSONAL INFORMATION Your personal information is protected by CHIEFS LIVE’s authorised service provider through various security measures including governing statutes such as the POPI Act. All supplied banking/credit information is stored and encrypted into CHIEFS LIVE payment gateway database which is only to be accessed by those authorised with special access rights to CHIEFS LIVE’s systems and are always required to keep the information confidential.
+Do Ad Partners Collect My Personal Information?
+In order to show you ads that you might interesting and/or relevant ("Targeted Ads"), Ad Partners collect and use your Advertising ID, Location Information, and Device Information. If location services are enabled in your Device settings, the Ad Partners may additionally collect your geolocation information. Because these Ad Partners' technologies control what kind of personal information is collected from your Device and how it is used, we encourage you to review their respective privacy policies.
 
-Unless you have disabled cookies in your Internet browser, we will store cookies on your computer/device when you visit our website. Cookies are small files that a site or its service provider transfers to your computer’s hard drive through your Web browser (if you allow) that enables the sites or service providers’ systems to recognize your browser and capture and remember certain information.
+Our Ad Partners:
+Google Ad Manager, privacy policy: https://policies.google.com/privacy?hl=en
+Facebook, privacy policy: https://www.facebook.com/about/privacy
+Mopub, privacy policy: https://www.mopub.com/en/legal/privacy
+Ogury, privacy policy: https://ogury.com/privacy-policy/
+Unity Ads, privacy policy: https://unity3d.com/legal/privacy-policy
+Sovrn, privacy policy: https://www.sovrn.com/legal/website-privacy/
+Criteo, privacy policy: https://www.criteo.com/privacy/
+How to Opt-Out of Receiving Targeted Ads?
+For more information you can checkout our Cookie Policy: https://appsbykoketso.com/en/cookie-policy/
 
-SECURITY 9.1. To protect your privacy and security, CHIEFS LIVE takes reasonable steps to verify your identity before granting you profile access or making corrections. You are responsible for maintaining the secrecy of your unique password and account information at all times. 9.2. CHIEFS LIVE uses safeguards to prevent loss of, or damage to or unauthorised destruction of personal information, and unlawful access to or processing of personal information. 9.3. In protecting your personal information, CHIEFS LIVE has due regard to generally accepted information security practices and procedures applicable in its industry. 9.4. CHIEFS LIVE cannot ensure or guarantee the security of any information that CHIEFS LIVE receives on your behalf to operate the Software and Service. 9.5. CHIEFS LIVE cannot guarantee that such information may not be accessed, disclosed, altered, or destroyed by breach of any of CHIEFS LIVE’s safeguards by a third party.
+Will APPS BY KOKETSO share any of the personal information it receives?
+Personal information about our users is an integral part of our business. We neither rent nor sell your personal information to anyone (with the exception of sharing your information with an applicable Application Partner – see the “Application Partner Treatment” section above). We share your personal information only as described below.
 
-CHANGES AND UPDATES TO PRIVACY POLICY 10.1. This Policy may be revised periodically without further notice and therefore you should revisit this page to stay aware of any changes. 10.2. Your continued use of the Software constitutes your agreement to this Policy and any future revisions.
+Application Partners: We will share your personal information with an applicable Application Partner (see the “Application Partner Treatment” section above).
 
-TERMINATION 11.1. Unless there is a specific legal requirement requiring CHIEFS LIVE to keep your information, CHIEFS LIVE will only retain and/or store your personal information for so long as required for CHIEFS LIVE to perform its main purpose and for which the information was collected or processed. 11.2. Upon termination of the Software and Service, CHIEFS LIVE will endeavour to delete the information that was collected, processed, and retained/stored by CHIEFS LIVE
+Agents: We employ other companies and people to perform tasks on our behalf and need to share your information with them to provide products or services to you. Unless we tell you differently, APPS BY KOKETSO’s agents do not have any right to use personal information we share with them beyond what is necessary to assist us. You hereby consent to our sharing of personal information for the above purposes.
+
+Business Transfers: In some cases, we may choose to buy or sell assets. In these types of transactions, customer information is typically one of the business assets that are transferred. Moreover, if APPS BY KOKETSO, or substantially all of its assets were acquired, or in the unlikely event that APPS BY KOKETSO goes out of business or enters bankruptcy, user information would be one of the assets that is transferred or acquired by a third party. You acknowledge that such transfers may occur, and that any acquirer of APPS BY KOKETSO may continue to use your personal information as set forth in this policy.
+
+Protection of APPS BY KOKETSO and Others: We may release personal information when we believe in good faith that release is necessary to comply with the law; enforce or apply our conditions of use and other agreements; or protect the rights, property, or safety of APPS BY KOKETSO, our employees, our users, or others. This includes exchanging information with other companies and organizations for fraud protection and credit risk reduction.
+
+With Your Consent: Except as set forth above, you will be notified when your personal information may be shared with third parties, and will be able to prevent the sharing of this information.
+
+How long will APPS BY KOKETSO keep my personal information?
+How long we store your personal information will depend on the purpose that we originally collected it. We will not retain personal information for longer than is necessary for our business or for legal requirements, but in any case no more than 60 months from the moment of the last user activity in the Application.
+
+How can I delete my personal information?
+To do this you need to contact us at support.90live@appsbykoketso.com and to provide us with your profile name on our website/app. Please specify if you would like to delete your account or any particular part of the information in it.
+
+Push notifications
+After downloading our App, you will be asked to accept or refuse push notifications. If you accept push notifications, we will collect and use push notification tokens to send you notifications on your mobile device. You may disable push notifications at any time by going to your App settings.
+
+Conditions of use
+If you decide to use or otherwise access the Application, your use/access and any possible dispute over privacy is subject to this Privacy Statement and our Terms of Use, including limitations on damages, arbitration of disputes, and application of California state law.
+
+How do I access or manage my personal data?
+If you want to update or manage the personal data that APPS BY KOKETSO has collected about you, please, contact us at support.90live@appsbykoketso.com
+
+Who can use the application?
+Our site, Application and the services available through APPS BY KOKETSO are not intended for persons under the age of 13. APPS BY KOKETSO does not knowingly or specifically collect information about children under the age of 13 and believes that children of any age should get their parents’ consent before giving out any personal information. We encourage you to participate in your child’s web experience.
+
+Changes to this privacy statement
+APPS BY KOKETSO may amend this Privacy Statement from time to time. Use of information we collect now is subject to the Privacy Statement in effect at the time such information is used. If we make changes in the way we use personal information, we will notify you by posting an announcement on our Site or sending you an email. Users are bound by any changes to the Privacy Statement when he or she uses or otherwise accesses the Application after such changes have been first posted.
+
+Embedding partner videos
+Where we embed the Dugout video player into our website, Dugout and appsbykoketso.com are joint data controllers in respect of the initial collection of information about your device collected by Dugout for advertising and analytics purposes. In terms of the division of data protection obligations in respect of this processing, appsbykoketso.com provides notice and obtains your permission for the collection of the device data, but appsbykoketso.com and Dugout are otherwise responsible for their own compliance with data protection legislation. Further information on how Dugout processes your information; including how Dugout enables you to exercise your data protection rights, can be found in the Dugout Privacy Policy https://dugout.com/privacy-policy .
+
+Questions or concerns
+If you have any questions or concerns regarding privacy on our Website, please send us a detailed message at support@appsbykoketso.com We will make every effort to resolve your concerns.
